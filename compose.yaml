@@ -4,7 +4,7 @@ services:
     ports:
       - "127.0.0.1:8080:8080"
   apicurio-registry-ui:
-    image: apicurio/apicurio-registry-ui:latest-release@sha256:7a46b33479a03e05afc8d3717dfd1366ce175c3998eb5485b0114a8f8bc18633
+    image: apicurio/apicurio-registry-ui:latest-release@sha256:e4ccd21c9a39c1a5f6c1405fc91838afd7c907cd87891154958af77fe46d6d95
     ports:
       - "127.0.0.1:8888:8080"
     depends_on:
